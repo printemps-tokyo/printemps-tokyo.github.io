@@ -211,8 +211,8 @@
     },
     {
       "name": "trendcat", "category": "productivity", "kind": "CLI", "language": "TypeScript", "released": "2026-06-21",
-      "en": "What's trending now on Hacker News, Reddit, Wikipedia, Hatena and Google News, in one place.",
-      "ja": "Hacker News・Reddit・Wikipedia・はてな・Googleニュースのいま話題のものをまとめて表示します。"
+      "en": "What's trending now on Hacker News, Lobsters, Wikipedia, Hatena and Google News, in one place.",
+      "ja": "Hacker News・Lobsters・Wikipedia・はてな・Googleニュースのいま話題のものをまとめて表示します。"
     },
     {
       "name": "daylog", "category": "productivity", "kind": "CLI", "language": "TypeScript", "released": "2026-06-19",
